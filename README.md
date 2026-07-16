@@ -73,13 +73,3 @@ The project demonstrates how a conventional bike platform can be modified into a
 - Improve wiring, enclosure, and safety protection
 - Add cloud dashboard for live data visualization
 
-## Author
-
-**Praneel Sindhwani**  
-B.Tech Computer Science Engineering  
-Chitkara University, Rajpura  
-
-- GitHub: [LuciferSindhwani](https://github.com/LuciferSindhwani)
-- LinkedIn: [Praneel Sindhwani](https://www.linkedin.com/in/praneel-sindhwani-488a0b3b3/)
-- LeetCode: [3doyWeTKPi](https://leetcode.com/u/3doyWeTKPi/)
-- Portfolio: [portfolio-zeta-neon-up2zsqh9gu.vercel.app](https://portfolio-zeta-neon-up2zsqh9gu.vercel.app/)
