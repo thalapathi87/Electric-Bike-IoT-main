@@ -1,0 +1,9 @@
+cd ~
+git clone https://github.com/LuciferSindhwani/Electric-Bike-IoT.git
+cd Electric-Bike-IoT
+
+# Now copy README.md, images/, and docs/ from this package into this folder.
+
+git add .
+git commit -m "Add Electric Bike IoT project documentation and images"
+git push origin main
